@@ -1,0 +1,30 @@
+{
+  "runs": 27,
+  "timepoints": 54,
+  "seeds": [
+    17,
+    18,
+    19
+  ],
+  "trajectory_clones": 22788,
+  "stages": 30,
+  "static_clones": 12660,
+  "trees": 31488,
+  "max_rk4_relative": 2.5938406411572514e-07,
+  "paired_replicates": 10000,
+  "matched_counts_to_release": true,
+  "same_counts_across_z": true,
+  "same_trees_across_z": true,
+  "methods": [
+    "ot",
+    "lineage",
+    "moslin",
+    "cospar",
+    "mmd",
+    "fc4_ode",
+    "fc4_ode_no_z",
+    "fc4",
+    "x4_no_z"
+  ],
+  "weighted_by": "observed clone size on evaluation day"
+}

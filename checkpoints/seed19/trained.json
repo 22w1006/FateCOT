@@ -1,0 +1,118 @@
+{
+  "seed": 19,
+  "arm": "log",
+  "condition": "both",
+  "batch": 256,
+  "steps": 12000,
+  "plan": "0a0ee151aec2ea81d81c0b1e4e9eb673ce178450272de27458283f6cdf190c44",
+  "inputs": {
+    "frame.pt": "047760c744dea59e845eb7b3d5cbefc853ec4979463122f8afb9db604f2dce62",
+    "coupling.npz": "0a0ee151aec2ea81d81c0b1e4e9eb673ce178450272de27458283f6cdf190c44",
+    "growth.npz": "a6d1cd864728a9d9fcb3b8fd4299b7f2875d8b97f6c22ba8655f273e146e2d22",
+    "balanced.npz": "bf5d715e5fa5b317771f84828eaf17ed089811b101ebd0dfe9cfcc028ab4445b",
+    "larry_centers.npz": "5b905306805f28d8333434261f350dbb51a53c59edaddd0a3eb97e80f0f3f8f3",
+    "processed.npz": "3567bbc4398ad6a5b45195d1dfe4837128003dbffa3af00ca914f5555a2593e2"
+  },
+  "history": [
+    {
+      "phase": "latent",
+      "step": 16,
+      "strong": 0.9458544162269276,
+      "latent": 0.938257509318238
+    },
+    {
+      "phase": "latent",
+      "step": 2000,
+      "strong": 0.6657632847823202,
+      "latent": 0.6441226054510796
+    },
+    {
+      "phase": "latent",
+      "step": 4000,
+      "strong": 0.7374779602458343,
+      "latent": 0.7132076797345644
+    },
+    {
+      "phase": "latent",
+      "step": 6000,
+      "strong": 0.6437649959322324,
+      "latent": 0.620526081610628
+    },
+    {
+      "phase": "latent",
+      "step": 8000,
+      "strong": 0.6425664513945282,
+      "latent": 0.6186007254568121
+    },
+    {
+      "phase": "latent",
+      "step": 10000,
+      "strong": 0.6767630309405077,
+      "latent": 0.6504660600382144
+    },
+    {
+      "phase": "latent",
+      "step": 12000,
+      "strong": 0.5985912601599499,
+      "latent": 0.5768886090545833
+    },
+    {
+      "phase": "zero",
+      "step": 16,
+      "strong": 0.7401753935090242,
+      "latent": 1.0383317169646278
+    },
+    {
+      "phase": "zero",
+      "step": 2000,
+      "strong": 0.6470773082963532,
+      "latent": 0.663918793224672
+    },
+    {
+      "phase": "zero",
+      "step": 4000,
+      "strong": 0.6594332087854639,
+      "latent": 0.6598055909373625
+    },
+    {
+      "phase": "zero",
+      "step": 6000,
+      "strong": 0.644930199669968,
+      "latent": 0.6385503675662646
+    },
+    {
+      "phase": "zero",
+      "step": 8000,
+      "strong": 0.6406838321499895,
+      "latent": 0.6299763282856271
+    },
+    {
+      "phase": "zero",
+      "step": 10000,
+      "strong": 0.6524263112179759,
+      "latent": 0.6596553803358406
+    },
+    {
+      "phase": "zero",
+      "step": 12000,
+      "strong": 0.6667394403684737,
+      "latent": 0.6503772673341791
+    }
+  ],
+  "checkpoints": {
+    "E.pt": "2d781a76f9dff463b441c3b1e2620c0da3957ed1a823c01cb9aa59cf4aa1fb83",
+    "latent.pt": "721d1d5fe7962b7028e0f0f1270f18cb4cf397f708b35e97cdf02ee5381c2a1a"
+  },
+  "architecture": "5x256",
+  "parameters": {
+    "strong": [
+      289330,
+      14898
+    ],
+    "latent": [
+      302130,
+      14898
+    ]
+  },
+  "jointly_timed_seconds": 435.5173665480688
+}

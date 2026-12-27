@@ -1,0 +1,5 @@
+# Python 3.11. No PyTorch or CUDA is necessary for plots.
+numpy==2.4.4
+scipy==1.17.1
+pandas==2.3.3
+matplotlib==3.10.8

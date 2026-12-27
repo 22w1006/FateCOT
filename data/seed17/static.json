@@ -1,0 +1,1345 @@
+{
+  "seed": 17,
+  "static_beta": 1.0,
+  "settings": {
+    "beta_static": 1.0,
+    "joint_mmd": "count",
+    "mmd_multiplier": 4.0
+  },
+  "mean_clone_lambda": 31.861929941378452,
+  "rounds": [
+    [
+      {
+        "iteration": 0,
+        "objective": 57.98337728363852,
+        "relative_gap": 0.7655467033981619,
+        "oracle_gap": 2.100085967366969e-07
+      },
+      {
+        "iteration": 1,
+        "objective": 44.182001023607434,
+        "relative_gap": 0.2709983429805445,
+        "oracle_gap": 2.1002712018581403e-07
+      },
+      {
+        "iteration": 2,
+        "objective": 41.993936262570585,
+        "relative_gap": 0.15591035628790764,
+        "oracle_gap": 2.1000100172639587e-07
+      },
+      {
+        "iteration": 3,
+        "objective": 40.9749447947916,
+        "relative_gap": 0.09955163265662872,
+        "oracle_gap": 2.0998735108195027e-07
+      },
+      {
+        "iteration": 4,
+        "objective": 40.31037037238566,
+        "relative_gap": 0.07193516607522697,
+        "oracle_gap": 2.1002868785932624e-07
+      },
+      {
+        "iteration": 5,
+        "objective": 40.0527953618495,
+        "relative_gap": 0.05686786461205543,
+        "oracle_gap": 2.100100851776128e-07
+      },
+      {
+        "iteration": 6,
+        "objective": 40.000551510837134,
+        "relative_gap": 0.04338771962024957,
+        "oracle_gap": 2.100289085787016e-07
+      },
+      {
+        "iteration": 7,
+        "objective": 39.70663378425,
+        "relative_gap": 0.03867281366546683,
+        "oracle_gap": 2.0998970542195415e-07
+      },
+      {
+        "iteration": 8,
+        "objective": 39.58274613190794,
+        "relative_gap": 0.031097030013227656,
+        "oracle_gap": 2.100327230622656e-07
+      },
+      {
+        "iteration": 9,
+        "objective": 39.547842649302204,
+        "relative_gap": 0.02312353614413967,
+        "oracle_gap": 2.1001739721435567e-07
+      },
+      {
+        "iteration": 10,
+        "objective": 39.466352191909685,
+        "relative_gap": 0.02076829821635151,
+        "oracle_gap": 2.1000662158126094e-07
+      },
+      {
+        "iteration": 11,
+        "objective": 39.41572203222459,
+        "relative_gap": 0.016237746276350967,
+        "oracle_gap": 2.1003345313404565e-07
+      },
+      {
+        "iteration": 12,
+        "objective": 39.366347293822,
+        "relative_gap": 0.015770783625733902,
+        "oracle_gap": 2.0999080901883098e-07
+      },
+      {
+        "iteration": 13,
+        "objective": 39.33777284343396,
+        "relative_gap": 0.012929811126530482,
+        "oracle_gap": 2.1002219644590204e-07
+      },
+      {
+        "iteration": 14,
+        "objective": 39.311101621007666,
+        "relative_gap": 0.011015533066828,
+        "oracle_gap": 2.1004319874338867e-07
+      },
+      {
+        "iteration": 15,
+        "objective": 39.2832189583382,
+        "relative_gap": 0.010759491561133646,
+        "oracle_gap": 2.099724440349064e-07
+      },
+      {
+        "iteration": 16,
+        "objective": 39.259269852681086,
+        "relative_gap": 0.009289962746442951,
+        "oracle_gap": 2.0999055434262863e-07
+      },
+      {
+        "iteration": 17,
+        "objective": 39.24116963404442,
+        "relative_gap": 0.00757007020266516,
+        "oracle_gap": 2.100167633535854e-07
+      },
+      {
+        "iteration": 18,
+        "objective": 39.22948553995709,
+        "relative_gap": 0.00623295980025638,
+        "oracle_gap": 2.0999886810576736e-07
+      },
+      {
+        "iteration": 19,
+        "objective": 39.21920114534775,
+        "relative_gap": 0.005693510657439306,
+        "oracle_gap": 2.0997038964687417e-07
+      },
+      {
+        "iteration": 20,
+        "objective": 39.21093845574928,
+        "relative_gap": 0.005141831609392747,
+        "oracle_gap": 2.100236339515775e-07
+      },
+      {
+        "iteration": 21,
+        "objective": 39.20355415670069,
+        "relative_gap": 0.004745548293427165,
+        "oracle_gap": 2.0999161266373614e-07
+      },
+      {
+        "iteration": 22,
+        "objective": 39.1971455137529,
+        "relative_gap": 0.004479875514455189,
+        "oracle_gap": 2.0998728882776747e-07
+      },
+      {
+        "iteration": 23,
+        "objective": 39.191829735987945,
+        "relative_gap": 0.003840235615958145,
+        "oracle_gap": 2.0997160643317426e-07
+      },
+      {
+        "iteration": 24,
+        "objective": 39.18736671323724,
+        "relative_gap": 0.0035193793105460208,
+        "oracle_gap": 2.1000384844039097e-07
+      },
+      {
+        "iteration": 25,
+        "objective": 39.18345679438273,
+        "relative_gap": 0.0033506658456205194,
+        "oracle_gap": 2.0998804153743217e-07
+      },
+      {
+        "iteration": 26,
+        "objective": 39.179932971783074,
+        "relative_gap": 0.003046160469130494,
+        "oracle_gap": 2.0997517755947824e-07
+      },
+      {
+        "iteration": 27,
+        "objective": 39.17707283305393,
+        "relative_gap": 0.0028002121839266828,
+        "oracle_gap": 2.0995752000944906e-07
+      },
+      {
+        "iteration": 28,
+        "objective": 39.17467060617773,
+        "relative_gap": 0.0025356138521113957,
+        "oracle_gap": 2.1005134838186368e-07
+      },
+      {
+        "iteration": 29,
+        "objective": 39.17270215238819,
+        "relative_gap": 0.002320675246084046,
+        "oracle_gap": 2.1000863635299504e-07
+      },
+      {
+        "iteration": 30,
+        "objective": 39.171021326428935,
+        "relative_gap": 0.0021683397222483254,
+        "oracle_gap": 2.1000226378846528e-07
+      }
+    ],
+    [
+      {
+        "iteration": 0,
+        "objective": 37.71182902483551,
+        "relative_gap": 0.010240006603937766,
+        "oracle_gap": 2.100022581289941e-07
+      },
+      {
+        "iteration": 1,
+        "objective": 37.69993384060756,
+        "relative_gap": 0.007172031399189583,
+        "oracle_gap": 2.099952630226364e-07
+      },
+      {
+        "iteration": 2,
+        "objective": 37.68912167979565,
+        "relative_gap": 0.006402895359323473,
+        "oracle_gap": 2.1002384335201055e-07
+      },
+      {
+        "iteration": 3,
+        "objective": 37.680385708925336,
+        "relative_gap": 0.005640422556471408,
+        "oracle_gap": 2.1002176066662248e-07
+      },
+      {
+        "iteration": 4,
+        "objective": 37.67278630766188,
+        "relative_gap": 0.005075664796243822,
+        "oracle_gap": 2.1000790628121498e-07
+      },
+      {
+        "iteration": 5,
+        "objective": 37.666274361124074,
+        "relative_gap": 0.004882540459611104,
+        "oracle_gap": 2.0999138062541844e-07
+      },
+      {
+        "iteration": 6,
+        "objective": 37.660419974520245,
+        "relative_gap": 0.004633628832299505,
+        "oracle_gap": 2.1004365150108172e-07
+      },
+      {
+        "iteration": 7,
+        "objective": 37.65510071595097,
+        "relative_gap": 0.004393317836157645,
+        "oracle_gap": 2.0999607232701273e-07
+      },
+      {
+        "iteration": 8,
+        "objective": 37.650131663629324,
+        "relative_gap": 0.004105854149549588,
+        "oracle_gap": 2.1002196440758437e-07
+      },
+      {
+        "iteration": 9,
+        "objective": 37.646038921108584,
+        "relative_gap": 0.0038233778504052317,
+        "oracle_gap": 2.100292934227407e-07
+      },
+      {
+        "iteration": 10,
+        "objective": 37.64165529542173,
+        "relative_gap": 0.003912478653392632,
+        "oracle_gap": 2.099702142032681e-07
+      },
+      {
+        "iteration": 11,
+        "objective": 37.63745758433423,
+        "relative_gap": 0.0037351597913592334,
+        "oracle_gap": 2.1000446532274777e-07
+      },
+      {
+        "iteration": 12,
+        "objective": 37.63344644889629,
+        "relative_gap": 0.0036447414307531805,
+        "oracle_gap": 2.1001755567954824e-07
+      },
+      {
+        "iteration": 13,
+        "objective": 37.63016319339385,
+        "relative_gap": 0.0031457317104464475,
+        "oracle_gap": 2.1004178953506904e-07
+      },
+      {
+        "iteration": 14,
+        "objective": 37.62751364522264,
+        "relative_gap": 0.002750996591797572,
+        "oracle_gap": 2.1002558080965763e-07
+      },
+      {
+        "iteration": 15,
+        "objective": 37.6252734797231,
+        "relative_gap": 0.002514505576322147,
+        "oracle_gap": 2.0997681880611554e-07
+      },
+      {
+        "iteration": 16,
+        "objective": 37.623470189094455,
+        "relative_gap": 0.002335177410735212,
+        "oracle_gap": 2.099970910318221e-07
+      },
+      {
+        "iteration": 17,
+        "objective": 37.621885387983255,
+        "relative_gap": 0.002089642493633776,
+        "oracle_gap": 2.100653102972233e-07
+      },
+      {
+        "iteration": 18,
+        "objective": 37.62059474048375,
+        "relative_gap": 0.001900671193028014,
+        "oracle_gap": 2.1000812700059035e-07
+      },
+      {
+        "iteration": 19,
+        "objective": 37.619493095671146,
+        "relative_gap": 0.0017915240996682525,
+        "oracle_gap": 2.1003233255875534e-07
+      },
+      {
+        "iteration": 20,
+        "objective": 37.61857682779469,
+        "relative_gap": 0.001645307703348001,
+        "oracle_gap": 2.1003279097591956e-07
+      },
+      {
+        "iteration": 21,
+        "objective": 37.61774788638161,
+        "relative_gap": 0.00152136212215295,
+        "oracle_gap": 2.100170067108454e-07
+      },
+      {
+        "iteration": 22,
+        "objective": 37.61706109009874,
+        "relative_gap": 0.0014523289282182632,
+        "oracle_gap": 2.0997851664746452e-07
+      },
+      {
+        "iteration": 23,
+        "objective": 37.616398293140016,
+        "relative_gap": 0.001359538724773513,
+        "oracle_gap": 2.100195421539265e-07
+      },
+      {
+        "iteration": 24,
+        "objective": 37.615818524103304,
+        "relative_gap": 0.0012795914436329972,
+        "oracle_gap": 2.0998392144242536e-07
+      },
+      {
+        "iteration": 25,
+        "objective": 37.61531229893715,
+        "relative_gap": 0.001189681235566124,
+        "oracle_gap": 2.099839327613677e-07
+      },
+      {
+        "iteration": 26,
+        "objective": 37.6148770266025,
+        "relative_gap": 0.0011135649694383226,
+        "oracle_gap": 2.0999876623528643e-07
+      },
+      {
+        "iteration": 27,
+        "objective": 37.614480080777355,
+        "relative_gap": 0.001072511268008532,
+        "oracle_gap": 2.099794108439083e-07
+      },
+      {
+        "iteration": 28,
+        "objective": 37.61413869986453,
+        "relative_gap": 0.0010027287124025537,
+        "oracle_gap": 2.1002708622898705e-07
+      },
+      {
+        "iteration": 29,
+        "objective": 37.613818501480445,
+        "relative_gap": 0.0009682452892298815,
+        "oracle_gap": 2.0998413650232955e-07
+      },
+      {
+        "iteration": 30,
+        "objective": 37.6135233296624,
+        "relative_gap": 0.0009102439389044626,
+        "oracle_gap": 2.099871586599307e-07
+      }
+    ],
+    [
+      {
+        "iteration": 0,
+        "objective": 37.515260569772536,
+        "relative_gap": 0.005506353232343982,
+        "oracle_gap": 2.100237245031161e-07
+      },
+      {
+        "iteration": 1,
+        "objective": 37.50976825292503,
+        "relative_gap": 0.0046464506584870564,
+        "oracle_gap": 2.0997814312236774e-07
+      },
+      {
+        "iteration": 2,
+        "objective": 37.505764370433276,
+        "relative_gap": 0.0039005710981162554,
+        "oracle_gap": 2.0997053679312441e-07
+      },
+      {
+        "iteration": 3,
+        "objective": 37.50225206399793,
+        "relative_gap": 0.0035494288242943275,
+        "oracle_gap": 2.10039395578767e-07
+      },
+      {
+        "iteration": 4,
+        "objective": 37.4990000708706,
+        "relative_gap": 0.0032674945521226394,
+        "oracle_gap": 2.0998943376733831e-07
+      },
+      {
+        "iteration": 5,
+        "objective": 37.49619155486128,
+        "relative_gap": 0.0030660966016480915,
+        "oracle_gap": 2.1004088967915408e-07
+      },
+      {
+        "iteration": 6,
+        "objective": 37.49378279246729,
+        "relative_gap": 0.0028560914410914826,
+        "oracle_gap": 2.099829140565583e-07
+      },
+      {
+        "iteration": 7,
+        "objective": 37.4915715878574,
+        "relative_gap": 0.0026926547535337927,
+        "oracle_gap": 2.100138091096382e-07
+      },
+      {
+        "iteration": 8,
+        "objective": 37.48947423182365,
+        "relative_gap": 0.0025754526690767213,
+        "oracle_gap": 2.0995440164083813e-07
+      },
+      {
+        "iteration": 9,
+        "objective": 37.48752986277279,
+        "relative_gap": 0.0025017253666896654,
+        "oracle_gap": 2.0997081976668255e-07
+      },
+      {
+        "iteration": 10,
+        "objective": 37.485661365762965,
+        "relative_gap": 0.0024083883947085298,
+        "oracle_gap": 2.0999323693196e-07
+      },
+      {
+        "iteration": 11,
+        "objective": 37.48401238458636,
+        "relative_gap": 0.0023292400951020757,
+        "oracle_gap": 2.0999617985696484e-07
+      },
+      {
+        "iteration": 12,
+        "objective": 37.48252513382419,
+        "relative_gap": 0.0022031871562633427,
+        "oracle_gap": 2.0997924671924455e-07
+      },
+      {
+        "iteration": 13,
+        "objective": 37.48104899686691,
+        "relative_gap": 0.002259665744726214,
+        "oracle_gap": 2.099770395254909e-07
+      },
+      {
+        "iteration": 14,
+        "objective": 37.479547645223974,
+        "relative_gap": 0.002218427992528237,
+        "oracle_gap": 2.1001510512853458e-07
+      },
+      {
+        "iteration": 15,
+        "objective": 37.4781144708863,
+        "relative_gap": 0.0021173474749755397,
+        "oracle_gap": 2.0999693256662956e-07
+      },
+      {
+        "iteration": 16,
+        "objective": 37.476772157511405,
+        "relative_gap": 0.0020401215236239604,
+        "oracle_gap": 2.1003039701961751e-07
+      },
+      {
+        "iteration": 17,
+        "objective": 37.47556863200678,
+        "relative_gap": 0.0018836030691587134,
+        "oracle_gap": 2.100621862691412e-07
+      },
+      {
+        "iteration": 18,
+        "objective": 37.474613606797675,
+        "relative_gap": 0.0017182434208484212,
+        "oracle_gap": 2.0999286906633437e-07
+      },
+      {
+        "iteration": 19,
+        "objective": 37.47370722327941,
+        "relative_gap": 0.0016276605413157326,
+        "oracle_gap": 2.1005610799711192e-07
+      },
+      {
+        "iteration": 20,
+        "objective": 37.47287834463345,
+        "relative_gap": 0.0015590693654894757,
+        "oracle_gap": 2.1003530378111602e-07
+      },
+      {
+        "iteration": 21,
+        "objective": 37.472209894582946,
+        "relative_gap": 0.0013978123744133922,
+        "oracle_gap": 2.1000515011875851e-07
+      },
+      {
+        "iteration": 22,
+        "objective": 37.47160743858613,
+        "relative_gap": 0.001303948527324001,
+        "oracle_gap": 2.099597272032027e-07
+      },
+      {
+        "iteration": 23,
+        "objective": 37.47105377216309,
+        "relative_gap": 0.001227797833351492,
+        "oracle_gap": 2.1002140977941036e-07
+      },
+      {
+        "iteration": 24,
+        "objective": 37.47059936059003,
+        "relative_gap": 0.001145275663425527,
+        "oracle_gap": 2.0998564192165897e-07
+      },
+      {
+        "iteration": 25,
+        "objective": 37.47020855747402,
+        "relative_gap": 0.0010572934025598272,
+        "oracle_gap": 2.0998411386444492e-07
+      },
+      {
+        "iteration": 26,
+        "objective": 37.46984657618201,
+        "relative_gap": 0.0009994197915281365,
+        "oracle_gap": 2.1004322704074448e-07
+      },
+      {
+        "iteration": 27,
+        "objective": 37.46951866858306,
+        "relative_gap": 0.0009542732330349579,
+        "oracle_gap": 2.100329494411121e-07
+      },
+      {
+        "iteration": 28,
+        "objective": 37.46923401513269,
+        "relative_gap": 0.0008885697079913078,
+        "oracle_gap": 2.0999516681162664e-07
+      },
+      {
+        "iteration": 29,
+        "objective": 37.46898014915069,
+        "relative_gap": 0.0008322652805724371,
+        "oracle_gap": 2.099859135762748e-07
+      },
+      {
+        "iteration": 30,
+        "objective": 37.46874380626421,
+        "relative_gap": 0.0008077074822289992,
+        "oracle_gap": 2.1001345822242607e-07
+      }
+    ],
+    [
+      {
+        "iteration": 0,
+        "objective": 37.4886999628138,
+        "relative_gap": 0.005026756306225561,
+        "oracle_gap": 2.1004083308444246e-07
+      },
+      {
+        "iteration": 1,
+        "objective": 37.484229435911836,
+        "relative_gap": 0.004228463968094213,
+        "oracle_gap": 2.0999874925687295e-07
+      },
+      {
+        "iteration": 2,
+        "objective": 37.480778437669166,
+        "relative_gap": 0.003549635435479318,
+        "oracle_gap": 2.1006507259943444e-07
+      },
+      {
+        "iteration": 3,
+        "objective": 37.47783185981619,
+        "relative_gap": 0.0032250563847318367,
+        "oracle_gap": 2.0999295961787298e-07
+      },
+      {
+        "iteration": 4,
+        "objective": 37.475016618041145,
+        "relative_gap": 0.003041417213354985,
+        "oracle_gap": 2.099747983749103e-07
+      },
+      {
+        "iteration": 5,
+        "objective": 37.47268470393105,
+        "relative_gap": 0.0027715409804820435,
+        "oracle_gap": 2.099919409130636e-07
+      },
+      {
+        "iteration": 6,
+        "objective": 37.470473993306946,
+        "relative_gap": 0.0026345715712542952,
+        "oracle_gap": 2.0997943348179294e-07
+      },
+      {
+        "iteration": 7,
+        "objective": 37.46854282824442,
+        "relative_gap": 0.002546542722661496,
+        "oracle_gap": 2.099478875895293e-07
+      },
+      {
+        "iteration": 8,
+        "objective": 37.46681158153067,
+        "relative_gap": 0.002406120522677917,
+        "oracle_gap": 2.100370129414073e-07
+      },
+      {
+        "iteration": 9,
+        "objective": 37.465208709090525,
+        "relative_gap": 0.002305999995890126,
+        "oracle_gap": 2.1000172613870478e-07
+      },
+      {
+        "iteration": 10,
+        "objective": 37.46365885439574,
+        "relative_gap": 0.0022334746039376144,
+        "oracle_gap": 2.1000940604107324e-07
+      },
+      {
+        "iteration": 11,
+        "objective": 37.46224282863017,
+        "relative_gap": 0.0021575289606839887,
+        "oracle_gap": 2.099831177975202e-07
+      },
+      {
+        "iteration": 12,
+        "objective": 37.46087403866463,
+        "relative_gap": 0.002131531239870623,
+        "oracle_gap": 2.100237245031161e-07
+      },
+      {
+        "iteration": 13,
+        "objective": 37.45954760788386,
+        "relative_gap": 0.0020921677331816246,
+        "oracle_gap": 2.099955573151369e-07
+      },
+      {
+        "iteration": 14,
+        "objective": 37.458207326940524,
+        "relative_gap": 0.00207335328762348,
+        "oracle_gap": 2.100190667583488e-07
+      },
+      {
+        "iteration": 15,
+        "objective": 37.45697959887513,
+        "relative_gap": 0.001952346321195767,
+        "oracle_gap": 2.1002963865048164e-07
+      },
+      {
+        "iteration": 16,
+        "objective": 37.455801429557646,
+        "relative_gap": 0.0019503244263873415,
+        "oracle_gap": 2.1002716546158335e-07
+      },
+      {
+        "iteration": 17,
+        "objective": 37.45469383327328,
+        "relative_gap": 0.0019352952137040688,
+        "oracle_gap": 2.100382127492939e-07
+      },
+      {
+        "iteration": 18,
+        "objective": 37.45365992888588,
+        "relative_gap": 0.0017072619001211229,
+        "oracle_gap": 2.099882679162787e-07
+      },
+      {
+        "iteration": 19,
+        "objective": 37.45280543660655,
+        "relative_gap": 0.0015717801871666436,
+        "oracle_gap": 2.1002701265586192e-07
+      },
+      {
+        "iteration": 20,
+        "objective": 37.45205009021115,
+        "relative_gap": 0.00143061820166132,
+        "oracle_gap": 2.1003560373308767e-07
+      },
+      {
+        "iteration": 21,
+        "objective": 37.45143782925188,
+        "relative_gap": 0.0013701477138393816,
+        "oracle_gap": 2.1001563145935275e-07
+      },
+      {
+        "iteration": 22,
+        "objective": 37.45085108812912,
+        "relative_gap": 0.001276745189731563,
+        "oracle_gap": 2.099829140565583e-07
+      },
+      {
+        "iteration": 23,
+        "objective": 37.45036995967882,
+        "relative_gap": 0.0011824419007443253,
+        "oracle_gap": 2.1000930983006346e-07
+      },
+      {
+        "iteration": 24,
+        "objective": 37.44991418159643,
+        "relative_gap": 0.0011200964608642156,
+        "oracle_gap": 2.100048445073157e-07
+      },
+      {
+        "iteration": 25,
+        "objective": 37.44950222857691,
+        "relative_gap": 0.0010739549312874705,
+        "oracle_gap": 2.1003637908063702e-07
+      },
+      {
+        "iteration": 26,
+        "objective": 37.449159328187534,
+        "relative_gap": 0.0009996089081369048,
+        "oracle_gap": 2.1000369563466957e-07
+      },
+      {
+        "iteration": 27,
+        "objective": 37.44885204836915,
+        "relative_gap": 0.0009333233265221316,
+        "oracle_gap": 2.100377203753027e-07
+      },
+      {
+        "iteration": 28,
+        "objective": 37.448578836140726,
+        "relative_gap": 0.000893222490688062,
+        "oracle_gap": 2.0998869237661592e-07
+      },
+      {
+        "iteration": 29,
+        "objective": 37.4483254552923,
+        "relative_gap": 0.0008318181409653338,
+        "oracle_gap": 2.0998187271386427e-07
+      },
+      {
+        "iteration": 30,
+        "objective": 37.448083416184936,
+        "relative_gap": 0.0008190957167310758,
+        "oracle_gap": 2.1003993888799867e-07
+      }
+    ],
+    [
+      {
+        "iteration": 0,
+        "objective": 37.47947388466916,
+        "relative_gap": 0.004980624290796225,
+        "oracle_gap": 2.1000087721803028e-07
+      },
+      {
+        "iteration": 1,
+        "objective": 37.475022087531215,
+        "relative_gap": 0.004184123711415577,
+        "oracle_gap": 2.0997358724808137e-07
+      },
+      {
+        "iteration": 2,
+        "objective": 37.47165725637749,
+        "relative_gap": 0.0035021888888087456,
+        "oracle_gap": 2.0998079741434328e-07
+      },
+      {
+        "iteration": 3,
+        "objective": 37.46856121225789,
+        "relative_gap": 0.0032925018205929896,
+        "oracle_gap": 2.0999675712302348e-07
+      },
+      {
+        "iteration": 4,
+        "objective": 37.465794035315774,
+        "relative_gap": 0.0029606584054912956,
+        "oracle_gap": 2.0997201957456917e-07
+      },
+      {
+        "iteration": 5,
+        "objective": 37.46346815634505,
+        "relative_gap": 0.0028105272518609524,
+        "oracle_gap": 2.1001140383439383e-07
+      },
+      {
+        "iteration": 6,
+        "objective": 37.46142600478189,
+        "relative_gap": 0.0026347307345630493,
+        "oracle_gap": 2.1001125668814358e-07
+      },
+      {
+        "iteration": 7,
+        "objective": 37.45947141069873,
+        "relative_gap": 0.002524646944076213,
+        "oracle_gap": 2.1002330004277887e-07
+      },
+      {
+        "iteration": 8,
+        "objective": 37.45765800757837,
+        "relative_gap": 0.002411570593683374,
+        "oracle_gap": 2.0999937745817205e-07
+      },
+      {
+        "iteration": 9,
+        "objective": 37.455951291618334,
+        "relative_gap": 0.0023348694309339546,
+        "oracle_gap": 2.1000908345121693e-07
+      },
+      {
+        "iteration": 10,
+        "objective": 37.45435012655291,
+        "relative_gap": 0.002263746347830246,
+        "oracle_gap": 2.099763943457783e-07
+      },
+      {
+        "iteration": 11,
+        "objective": 37.452907610852535,
+        "relative_gap": 0.0021850540411605273,
+        "oracle_gap": 2.1001418829420613e-07
+      },
+      {
+        "iteration": 12,
+        "objective": 37.451501516787246,
+        "relative_gap": 0.0021614822305529684,
+        "oracle_gap": 2.099927106011418e-07
+      },
+      {
+        "iteration": 13,
+        "objective": 37.4501621763328,
+        "relative_gap": 0.0021014206247142076,
+        "oracle_gap": 2.1004117831218342e-07
+      },
+      {
+        "iteration": 14,
+        "objective": 37.448924282184535,
+        "relative_gap": 0.0020311767097548794,
+        "oracle_gap": 2.0998443079483005e-07
+      },
+      {
+        "iteration": 15,
+        "objective": 37.447673572451706,
+        "relative_gap": 0.0019942929306919766,
+        "oracle_gap": 2.0998391012348303e-07
+      },
+      {
+        "iteration": 16,
+        "objective": 37.44647573427191,
+        "relative_gap": 0.0019291766745132583,
+        "oracle_gap": 2.1001624268223837e-07
+      },
+      {
+        "iteration": 17,
+        "objective": 37.44526849298473,
+        "relative_gap": 0.001897904562379579,
+        "oracle_gap": 2.0999174849104406e-07
+      },
+      {
+        "iteration": 18,
+        "objective": 37.44428429031897,
+        "relative_gap": 0.0016730756142902,
+        "oracle_gap": 2.0999398964162469e-07
+      },
+      {
+        "iteration": 19,
+        "objective": 37.443452517004474,
+        "relative_gap": 0.0015462406070168907,
+        "oracle_gap": 2.1e-07
+      },
+      {
+        "iteration": 20,
+        "objective": 37.442708057552906,
+        "relative_gap": 0.0014597749220840188,
+        "oracle_gap": 2.100303687222617e-07
+      },
+      {
+        "iteration": 21,
+        "objective": 37.44209817582665,
+        "relative_gap": 0.0013353460847850794,
+        "oracle_gap": 2.0995642773151456e-07
+      },
+      {
+        "iteration": 22,
+        "objective": 37.441548026114596,
+        "relative_gap": 0.00124005116811404,
+        "oracle_gap": 2.0998956959464623e-07
+      },
+      {
+        "iteration": 23,
+        "objective": 37.44107636631107,
+        "relative_gap": 0.0011576503261097645,
+        "oracle_gap": 2.100191629693586e-07
+      },
+      {
+        "iteration": 24,
+        "objective": 37.440646870768205,
+        "relative_gap": 0.0010966463072916374,
+        "oracle_gap": 2.0993847588898491e-07
+      },
+      {
+        "iteration": 25,
+        "objective": 37.44026180546855,
+        "relative_gap": 0.0010274732545368134,
+        "oracle_gap": 2.099680579447549e-07
+      },
+      {
+        "iteration": 26,
+        "objective": 37.43992887643836,
+        "relative_gap": 0.0009623904939701592,
+        "oracle_gap": 2.1000453323640171e-07
+      },
+      {
+        "iteration": 27,
+        "objective": 37.439635599173826,
+        "relative_gap": 0.0009062646570522798,
+        "oracle_gap": 2.1001582954084346e-07
+      },
+      {
+        "iteration": 28,
+        "objective": 37.439376625583684,
+        "relative_gap": 0.0008683091039254018,
+        "oracle_gap": 2.1001358839026284e-07
+      },
+      {
+        "iteration": 29,
+        "objective": 37.43912930203259,
+        "relative_gap": 0.000831351030968601,
+        "oracle_gap": 2.1005115595984412e-07
+      },
+      {
+        "iteration": 30,
+        "objective": 37.43891314650179,
+        "relative_gap": 0.0007854321295945241,
+        "oracle_gap": 2.0995795578872863e-07
+      }
+    ],
+    [
+      {
+        "iteration": 0,
+        "objective": 37.49678084427527,
+        "relative_gap": 0.004912407063872789,
+        "oracle_gap": 2.100038258025063e-07
+      },
+      {
+        "iteration": 1,
+        "objective": 37.49201187411777,
+        "relative_gap": 0.004195508815280439,
+        "oracle_gap": 2.0996926341211268e-07
+      },
+      {
+        "iteration": 2,
+        "objective": 37.488693168866085,
+        "relative_gap": 0.003583157193301023,
+        "oracle_gap": 2.1003335692303587e-07
+      },
+      {
+        "iteration": 3,
+        "objective": 37.485732371597265,
+        "relative_gap": 0.003266518891854555,
+        "oracle_gap": 2.100250940951376e-07
+      },
+      {
+        "iteration": 4,
+        "objective": 37.482956858158474,
+        "relative_gap": 0.0030258881162464214,
+        "oracle_gap": 2.0999384815484562e-07
+      },
+      {
+        "iteration": 5,
+        "objective": 37.480507492414745,
+        "relative_gap": 0.0027841043268590337,
+        "oracle_gap": 2.099924502654683e-07
+      },
+      {
+        "iteration": 6,
+        "objective": 37.47833735981258,
+        "relative_gap": 0.0026513435488450697,
+        "oracle_gap": 2.1001911769358927e-07
+      },
+      {
+        "iteration": 7,
+        "objective": 37.47619745869384,
+        "relative_gap": 0.002574955982503207,
+        "oracle_gap": 2.0990606975710445e-07
+      },
+      {
+        "iteration": 8,
+        "objective": 37.474447348830644,
+        "relative_gap": 0.002397329628764438,
+        "oracle_gap": 2.0997517755947824e-07
+      },
+      {
+        "iteration": 9,
+        "objective": 37.47278354506568,
+        "relative_gap": 0.0023257554152249864,
+        "oracle_gap": 2.099976003842268e-07
+      },
+      {
+        "iteration": 10,
+        "objective": 37.47130880809478,
+        "relative_gap": 0.002211572767132076,
+        "oracle_gap": 2.1001614081175744e-07
+      },
+      {
+        "iteration": 11,
+        "objective": 37.46986239378222,
+        "relative_gap": 0.0021389618950651036,
+        "oracle_gap": 2.100006168823568e-07
+      },
+      {
+        "iteration": 12,
+        "objective": 37.468451413392216,
+        "relative_gap": 0.0021132159734716703,
+        "oracle_gap": 2.1000363903995793e-07
+      },
+      {
+        "iteration": 13,
+        "objective": 37.46712585930576,
+        "relative_gap": 0.002067795760183401,
+        "oracle_gap": 2.1000082628278982e-07
+      },
+      {
+        "iteration": 14,
+        "objective": 37.46590867864479,
+        "relative_gap": 0.002003870090939476,
+        "oracle_gap": 2.1002105889219825e-07
+      },
+      {
+        "iteration": 15,
+        "objective": 37.464736221299525,
+        "relative_gap": 0.0019540782533721103,
+        "oracle_gap": 2.1000250148625413e-07
+      },
+      {
+        "iteration": 16,
+        "objective": 37.463619198579735,
+        "relative_gap": 0.0019183995051829002,
+        "oracle_gap": 2.1001400153165775e-07
+      },
+      {
+        "iteration": 17,
+        "objective": 37.4625163170888,
+        "relative_gap": 0.0018638582939032643,
+        "oracle_gap": 2.099986926621613e-07
+      },
+      {
+        "iteration": 18,
+        "objective": 37.461593515446,
+        "relative_gap": 0.001653777925605318,
+        "oracle_gap": 2.1004174425929973e-07
+      },
+      {
+        "iteration": 19,
+        "objective": 37.46075154583738,
+        "relative_gap": 0.0015562766823844624,
+        "oracle_gap": 2.0999356518128745e-07
+      },
+      {
+        "iteration": 20,
+        "objective": 37.46005091300892,
+        "relative_gap": 0.001463076100153976,
+        "oracle_gap": 2.100608166771197e-07
+      },
+      {
+        "iteration": 21,
+        "objective": 37.45937729044043,
+        "relative_gap": 0.0013649099501735118,
+        "oracle_gap": 2.0997240441860827e-07
+      },
+      {
+        "iteration": 22,
+        "objective": 37.458819973339466,
+        "relative_gap": 0.0012834743438096142,
+        "oracle_gap": 2.100550213786486e-07
+      },
+      {
+        "iteration": 23,
+        "objective": 37.45830119680094,
+        "relative_gap": 0.0011978275919017614,
+        "oracle_gap": 2.1000241093471553e-07
+      },
+      {
+        "iteration": 24,
+        "objective": 37.45788003420487,
+        "relative_gap": 0.0011054851589573818,
+        "oracle_gap": 2.1002345284850027e-07
+      },
+      {
+        "iteration": 25,
+        "objective": 37.45748371312838,
+        "relative_gap": 0.0010499409565075128,
+        "oracle_gap": 2.0999870398110363e-07
+      },
+      {
+        "iteration": 26,
+        "objective": 37.45713492745397,
+        "relative_gap": 0.0010031855012152136,
+        "oracle_gap": 2.100109171198738e-07
+      },
+      {
+        "iteration": 27,
+        "objective": 37.456812129993274,
+        "relative_gap": 0.0009445536196756568,
+        "oracle_gap": 2.099908995703696e-07
+      },
+      {
+        "iteration": 28,
+        "objective": 37.45653847888017,
+        "relative_gap": 0.000873553011371221,
+        "oracle_gap": 2.099722742507715e-07
+      },
+      {
+        "iteration": 29,
+        "objective": 37.45629775526856,
+        "relative_gap": 0.0008289924259209035,
+        "oracle_gap": 2.0998545515911058e-07
+      },
+      {
+        "iteration": 30,
+        "objective": 37.45606215571289,
+        "relative_gap": 0.0008008385162086721,
+        "oracle_gap": 2.0997856758270498e-07
+      }
+    ],
+    [
+      {
+        "iteration": 0,
+        "objective": 37.493229142982464,
+        "relative_gap": 0.004789177309393857,
+        "oracle_gap": 2.1001304508103116e-07
+      },
+      {
+        "iteration": 1,
+        "objective": 37.48909087115439,
+        "relative_gap": 0.004090274132704078,
+        "oracle_gap": 2.0994068308273855e-07
+      },
+      {
+        "iteration": 2,
+        "objective": 37.48560211341008,
+        "relative_gap": 0.0034928434762051216,
+        "oracle_gap": 2.0996137410931118e-07
+      },
+      {
+        "iteration": 3,
+        "objective": 37.48280583901087,
+        "relative_gap": 0.0030660442092033243,
+        "oracle_gap": 2.099898525682044e-07
+      },
+      {
+        "iteration": 4,
+        "objective": 37.48025343973473,
+        "relative_gap": 0.002951320729845737,
+        "oracle_gap": 2.0999660997677326e-07
+      },
+      {
+        "iteration": 5,
+        "objective": 37.47797590186286,
+        "relative_gap": 0.002732755085727688,
+        "oracle_gap": 2.1000288633029323e-07
+      },
+      {
+        "iteration": 6,
+        "objective": 37.47595505262691,
+        "relative_gap": 0.002588320475635378,
+        "oracle_gap": 2.0997788278669424e-07
+      },
+      {
+        "iteration": 7,
+        "objective": 37.47407751077061,
+        "relative_gap": 0.0024816852893736994,
+        "oracle_gap": 2.1001746512800961e-07
+      },
+      {
+        "iteration": 8,
+        "objective": 37.47232248264373,
+        "relative_gap": 0.0023399012883133737,
+        "oracle_gap": 2.0997361554543718e-07
+      },
+      {
+        "iteration": 9,
+        "objective": 37.47067952749958,
+        "relative_gap": 0.002322295231796861,
+        "oracle_gap": 2.0999490081648195e-07
+      },
+      {
+        "iteration": 10,
+        "objective": 37.469161700701505,
+        "relative_gap": 0.0021888957854944453,
+        "oracle_gap": 2.100295707368277e-07
+      },
+      {
+        "iteration": 11,
+        "objective": 37.46775213875714,
+        "relative_gap": 0.0021473915051129257,
+        "oracle_gap": 2.099689238438429e-07
+      },
+      {
+        "iteration": 12,
+        "objective": 37.46641671763536,
+        "relative_gap": 0.0021038550803611777,
+        "oracle_gap": 2.1001370723915725e-07
+      },
+      {
+        "iteration": 13,
+        "objective": 37.46515871638037,
+        "relative_gap": 0.0020278075304542937,
+        "oracle_gap": 2.100029995197165e-07
+      },
+      {
+        "iteration": 14,
+        "objective": 37.463854235272585,
+        "relative_gap": 0.0019989636418629563,
+        "oracle_gap": 2.0999911712249854e-07
+      },
+      {
+        "iteration": 15,
+        "objective": 37.462717380954224,
+        "relative_gap": 0.0018912832107535948,
+        "oracle_gap": 2.1000040748192376e-07
+      },
+      {
+        "iteration": 16,
+        "objective": 37.46156786577632,
+        "relative_gap": 0.0019071125698063161,
+        "oracle_gap": 2.0996368317354578e-07
+      },
+      {
+        "iteration": 17,
+        "objective": 37.460508837507696,
+        "relative_gap": 0.001865222228982447,
+        "oracle_gap": 2.100035994236598e-07
+      },
+      {
+        "iteration": 18,
+        "objective": 37.45951167084052,
+        "relative_gap": 0.0016791655746412238,
+        "oracle_gap": 2.099741079194284e-07
+      },
+      {
+        "iteration": 19,
+        "objective": 37.4586695577275,
+        "relative_gap": 0.0015515288612625486,
+        "oracle_gap": 2.0993077900820295e-07
+      },
+      {
+        "iteration": 20,
+        "objective": 37.45795095382427,
+        "relative_gap": 0.0014496298999402077,
+        "oracle_gap": 2.1003023855442496e-07
+      },
+      {
+        "iteration": 21,
+        "objective": 37.45732784511588,
+        "relative_gap": 0.001310946842676378,
+        "oracle_gap": 2.1002354905951005e-07
+      },
+      {
+        "iteration": 22,
+        "objective": 37.45677253328753,
+        "relative_gap": 0.0012603123903095928,
+        "oracle_gap": 2.1002051558296657e-07
+      },
+      {
+        "iteration": 23,
+        "objective": 37.45625774961992,
+        "relative_gap": 0.0011590862069829498,
+        "oracle_gap": 2.0999132969017798e-07
+      },
+      {
+        "iteration": 24,
+        "objective": 37.45583802146794,
+        "relative_gap": 0.0010769808501820957,
+        "oracle_gap": 2.1004721696791455e-07
+      },
+      {
+        "iteration": 25,
+        "objective": 37.455480083795685,
+        "relative_gap": 0.0010191534936134867,
+        "oracle_gap": 2.099805766949679e-07
+      },
+      {
+        "iteration": 26,
+        "objective": 37.45514939106259,
+        "relative_gap": 0.0009588228375370444,
+        "oracle_gap": 2.0998575511108223e-07
+      },
+      {
+        "iteration": 27,
+        "objective": 37.454857585538115,
+        "relative_gap": 0.0009207859765197479,
+        "oracle_gap": 2.099574690742086e-07
+      },
+      {
+        "iteration": 28,
+        "objective": 37.45459972055761,
+        "relative_gap": 0.0008637780181074685,
+        "oracle_gap": 2.099904807695035e-07
+      },
+      {
+        "iteration": 29,
+        "objective": 37.45435694680375,
+        "relative_gap": 0.000839977825033354,
+        "oracle_gap": 2.1003323807414146e-07
+      },
+      {
+        "iteration": 30,
+        "objective": 37.454129807454024,
+        "relative_gap": 0.0007921481347595468,
+        "oracle_gap": 2.1002902742759602e-07
+      }
+    ]
+  ],
+  "audited_objective": [
+    502.3184424745991,
+    499.32128277354366,
+    498.39273361360245,
+    498.2609187382442,
+    497.904619652523,
+    497.43728625831386,
+    497.4615854460862
+  ],
+  "certificate": {
+    "m_A": 0.4422381350733213,
+    "residual_lipschitz_bound": 0.28736937719405076,
+    "residual_budget": 0.2874547877976589,
+    "lower_bound": 0.15478334727566245
+  },
+  "nnz": 53955,
+  "supervised": 579
+}

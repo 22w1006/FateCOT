@@ -1,0 +1,11 @@
+* text=auto eol=lf
+# The per-run SHA256s cover the original byte layout, including CSV line endings.
+/checkpoints/** -text
+*.zip binary
+/data/** -text
+*.npz binary
+*.pt binary
+*.png binary
+*.pdf binary
+*.gz binary
+*.csv -text
